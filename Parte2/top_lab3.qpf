@@ -1,0 +1,6 @@
+QUARTUS_VERSION = "25.1"
+DATE = "10:00:00  December 10, 2026"
+
+# Revisions
+
+PROJECT_REVISION = "top_lab3"

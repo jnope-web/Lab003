@@ -1,0 +1,37 @@
+[*]
+[*] Vista que dejamos guardada para la captura del informe
+[*]
+[dumpfile] "sistema_tb.vcd"
+[timestart] 0
+[size] 1400 700
+[pos] -1 -1
+*-6.400000 0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] sistema_tb.
+[sst_width] 220
+[signals_width] 220
+[sst_expanded] 1
+[sst_vpaned_height] 200
+@24
+sistema_tb.A[3:0]
+@24
+sistema_tb.B[3:0]
+@28
+sistema_tb.Op
+@28
+sistema_tb.R[4:0]
+@28
+sistema_tb.uut.signo
+@24
+sistema_tb.uut.mag[4:0]
+@24
+sistema_tb.uut.decenas[3:0]
+@24
+sistema_tb.uut.unidades[3:0]
+@28
+sistema_tb.seg_signo[6:0]
+@28
+sistema_tb.seg_dec[6:0]
+@28
+sistema_tb.seg_uni[6:0]
+[pattern_trace] 1
+[pattern_trace] 0
