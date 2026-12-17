@@ -1,0 +1,19 @@
+[*]
+[*] Vista que dejamos guardada para la captura del informe
+[*]
+[dumpfile] "BCDtoSSeg_tb.vcd"
+[timestart] 0
+[size] 1400 700
+[pos] -1 -1
+*-7.300000 0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] BCDtoSSeg_tb.
+[sst_width] 220
+[signals_width] 220
+[sst_expanded] 1
+[sst_vpaned_height] 200
+@28
+BCDtoSSeg_tb.BCD[3:0]
+@28
+BCDtoSSeg_tb.Sseg[6:0]
+[pattern_trace] 1
+[pattern_trace] 0
